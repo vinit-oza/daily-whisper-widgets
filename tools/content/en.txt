@@ -1,0 +1,102 @@
+# lang|kind|author|source|tags|conf|text|meaning     ("//" = line break; conf: high, medium, para = my own wording of a public-domain source)
+en|motivation|Swami Vivekananda|Complete Works|courage,hope|high|All power is within you; you can do anything and everything. Believe in that.|
+en|motivation|Swami Vivekananda|Complete Works|courage|high|Strength is life, weakness is death.|
+en|motivation|Swami Vivekananda|Complete Works|focus,discipline|medium|Take up one idea. Make that one idea your life; think of it, dream of it, live on that idea.|
+en|motivation|Swami Vivekananda|Karma-Yoga|wisdom,focus|high|We are what our thoughts have made us; so take care about what you think.|
+en|motivation|Swami Vivekananda|Complete Works|courage|medium|The greatest sin is to think yourself weak.|
+en|motivation|Swami Vivekananda|Katha Upanishad, as spoken by Vivekananda|discipline,courage|medium|Arise, awake, and stop not till the goal is reached.|
+en|motivation|Swami Vivekananda|Complete Works|humility,wisdom|medium|Condemn none: if you can stretch out a helping hand, do so.|
+en|motivation|Marcus Aurelius|Meditations 4.3|calm|para|You can retreat into yourself whenever you choose. Nowhere is quieter than your own mind.|
+en|motivation|Marcus Aurelius|Meditations 5.20|courage,discipline|para|What stands in the way becomes the way.|
+en|motivation|Marcus Aurelius|Meditations 12.17|wisdom,discipline|para|If it is not right, do not do it. If it is not true, do not say it.|
+en|motivation|Marcus Aurelius|Meditations 10.16|discipline,wisdom|para|Waste no more time arguing about what a good person should be. Be one.|
+en|motivation|Marcus Aurelius|Meditations 6.6|calm,wisdom|para|The best revenge is not to be like the one who wronged you.|
+en|motivation|Marcus Aurelius|Meditations 7.67|calm,gratitude|para|Very little is needed to make a happy life. It is all within you, in your way of thinking.|
+en|motivation|Marcus Aurelius|Meditations 9.35|loss,patience,calm|para|Loss is nothing but change, and change is nature's delight.|
+en|motivation|Marcus Aurelius|Meditations 6.39|gratitude,love|para|Accept the things fate binds you to, and love the people fate brings you together with, with all your heart.|
+en|motivation|Marcus Aurelius|Meditations 2.11|focus,discipline|para|You could leave life right now. Let that decide what you do, say and think.|
+en|motivation|Marcus Aurelius|Meditations 11.18|calm,patience|para|Anger does more harm than the thing that caused it.|
+en|motivation|Marcus Aurelius|Meditations 7.47|calm,gratitude|para|Look at the stars and see yourself running with them. Dwell on the beauty of life.|
+en|motivation|Marcus Aurelius|Meditations 5.1|discipline,courage|para|When you wake up reluctant, remember: I am rising to do a human being's work.|
+en|motivation|Seneca|Letters to Lucilius 13|calm,courage|para|We suffer more often in imagination than in reality.|
+en|motivation|Seneca|On the Shortness of Life 1|focus,wisdom|para|It is not that we have a short time to live, but that we waste much of it.|
+en|motivation|Seneca|Letters to Lucilius 1|focus,discipline|para|While we are postponing, life speeds by.|
+en|motivation|Seneca|Letters to Lucilius 101|hope,focus|para|Begin at once to live, and count each day as a separate life.|
+en|motivation|Seneca|Letters to Lucilius 71|focus,wisdom|para|If a person does not know which port they are sailing to, no wind is favourable.|
+en|motivation|Seneca|On Providence 5|courage,patience|para|Fire tests gold; adversity tests the strong.|
+en|motivation|Seneca|Letters to Lucilius|courage,patience|medium|Difficulties strengthen the mind, as labour does the body.|
+en|motivation|Epictetus|Enchiridion 5|calm,wisdom|para|People are disturbed not by things, but by the views they take of them.|
+en|motivation|Epictetus|Discourses 3.23|discipline,focus|para|First say to yourself what you would be; then do what you have to do.|
+en|motivation|Ralph Waldo Emerson|Essays: Circles|hope,focus|high|Nothing great was ever achieved without enthusiasm.|
+en|motivation|Ralph Waldo Emerson|Essays: Self-Reliance|courage|high|Trust thyself: every heart vibrates to that iron string.|
+en|motivation|Ralph Waldo Emerson|Essays: Self-Reliance|calm|high|Nothing can bring you peace but yourself.|
+en|motivation|Ralph Waldo Emerson|Essays: Friendship|love|high|The only way to have a friend is to be one.|
+en|motivation|Ralph Waldo Emerson|Letters and Journals|gratitude,hope|medium|Write it on your heart that every day is the best day in the year.|
+en|motivation|Henry David Thoreau|Walden|hope,courage|high|If one advances confidently in the direction of his dreams, and endeavors to live the life which he has imagined, he will meet with a success unexpected in common hours.|
+en|motivation|Henry David Thoreau|Walden|wisdom|high|Not till we are lost, in other words not till we have lost the world, do we begin to find ourselves.|
+en|motivation|Henry David Thoreau|Walden|wisdom|high|Things do not change; we change.|
+en|motivation|Henry David Thoreau|Journal|focus,wisdom|medium|How vain it is to sit down to write when you have not stood up to live.|
+en|motivation|Henry David Thoreau|Walden|wisdom,humility|high|Rather than love, than money, than fame, give me truth.|
+en|motivation|Benjamin Franklin|Poor Richard's Almanack|discipline|high|Well done is better than well said.|
+en|motivation|Benjamin Franklin|Poor Richard's Almanack|focus,discipline|high|Do not squander time, for that is the stuff life is made of.|
+en|motivation|Benjamin Franklin|Poor Richard's Almanack|patience|high|He that can have patience can have what he will.|
+en|motivation|Benjamin Franklin|Poor Richard's Almanack|discipline|high|Lost time is never found again.|
+en|motivation|Lao Tzu|Tao Te Ching 64|hope,patience|para|A journey of a thousand miles begins with a single step.|
+en|motivation|Lao Tzu|Tao Te Ching 33|wisdom,humility|para|To know others is intelligence. To know yourself is true wisdom.|
+en|motivation|Lao Tzu|Tao Te Ching 44|gratitude,calm|para|Be content with what you have, and rejoice in the way things are.|
+en|motivation|Confucius|Analects 2.17|wisdom,humility|para|To know what you know and what you do not know: that is true knowledge.|
+en|motivation|Confucius|Analects 4.17|wisdom,humility|para|When you see a worthy person, think of becoming like them. When you see an unworthy one, look within yourself.|
+en|motivation|Confucius|Analects 2.15|wisdom,focus|para|Learning without thought is labour lost. Thought without learning is dangerous.|
+en|motivation|Aesop|Fables|patience,discipline|high|Slow and steady wins the race.|
+en|motivation|Aesop|Fables|courage,wisdom|medium|Appearances often are deceiving.|
+en|motivation|Aesop|Fables|patience,discipline|medium|Little by little does the trick.|
+en|motivation|Proverb|Traditional|hope|high|Where there is a will, there is a way.|
+en|motivation|Proverb|Traditional|hope,patience|high|Every cloud has a silver lining.|
+en|motivation|Thomas Fuller|Gnomologia (1650)|hope,patience,loss|medium|It is always darkest just before the day dawneth.|
+en|motivation|Proverb|Traditional|patience|high|Rome was not built in a day.|
+en|motivation|Proverb|Traditional|courage,hope|medium|Fall seven times, stand up eight.|
+en|motivation|Proverb|Traditional|calm,patience,loss|medium|This too shall pass.|
+en|motivation|Proverb|Traditional|hope,courage|medium|It is better to light a candle than to curse the darkness.|
+en|motivation|Proverb|Traditional|calm,wisdom|high|Still waters run deep.|
+en|motivation|Proverb|Traditional|discipline,focus|high|A stitch in time saves nine.|
+en|motivation|Proverb|Traditional|patience,hope|high|Good things come to those who wait.|
+en|poem|Rabindranath Tagore|Stray Birds (1916)|hope,loss|high|If you shed tears when you miss the sun, you also miss the stars.|
+en|poem|Rabindranath Tagore|Stray Birds (1916)|calm,wisdom|high|The butterfly counts not months but moments, and has time enough.|
+en|poem|Rabindranath Tagore|Stray Birds (1916)|hope,courage|high|Faith is the bird that feels the light and sings when the dawn is still dark.|
+en|poem|Rabindranath Tagore|Stray Birds (1916)|calm,gratitude|high|Let life be beautiful like summer flowers and death like autumn leaves.|
+en|poem|Rabindranath Tagore|Stray Birds (1916)|calm,loss|high|Sorrow is hushed into peace in my heart like the evening among the silent trees.|
+en|poem|Rabindranath Tagore|Stray Birds (1916)|loss,hope|high|It is the tears of the earth that keep her smiles in bloom.|
+en|poem|Rabindranath Tagore|Stray Birds (1916)|calm,wisdom|high|Trees are the earth's endless effort to speak to the listening heaven.|
+en|poem|Rabindranath Tagore|Stray Birds (1916)|love|high|You smiled and talked to me of nothing and I felt that for this I had been waiting long.|
+en|poem|Rabindranath Tagore|Stray Birds (1916)|gratitude,hope|high|Clouds come floating into my life, no longer to carry rain or usher storm, but to add color to my sunset sky.|
+en|poem|Rabindranath Tagore|Fruit-Gathering (1916)|courage|high|Let me not pray to be sheltered from dangers, but to be fearless in facing them.//Let me not beg for the stilling of my pain, but for the heart to conquer it.|
+en|poem|Rabindranath Tagore|Gitanjali 35 (1912)|courage,wisdom|high|Where the mind is without fear and the head is held high; where knowledge is free.|
+en|poem|Rabindranath Tagore|Gitanjali 1 (1912)|gratitude,devotion|high|Thou hast made me endless, such is thy pleasure.|
+en|poem|Rabindranath Tagore|Gitanjali 69 (1912)|gratitude,calm|high|The same stream of life that runs through my veins night and day runs through the world and dances in rhythmic measures.|
+en|poem|Rabindranath Tagore|Gitanjali 12 (1912)|hope,focus|high|The song that I came to sing remains unsung to this day.|
+en|poem|Rudyard Kipling|If— (1910)|courage,calm|high|If you can keep your head when all about you//Are losing theirs and blaming it on you.|
+en|poem|Rudyard Kipling|If— (1910)|calm,courage|high|If you can meet with Triumph and Disaster//And treat those two impostors just the same.|
+en|poem|Rudyard Kipling|If— (1910)|hope,focus|high|If you can dream, and not make dreams your master.|
+en|poem|William Ernest Henley|Invictus (1888)|courage|high|I am the master of my fate,//I am the captain of my soul.|
+en|poem|William Ernest Henley|Invictus (1888)|courage,hope|high|Out of the night that covers me,//Black as the pit from pole to pole,//I thank whatever gods may be//For my unconquerable soul.|
+en|poem|Alfred, Lord Tennyson|Ulysses (1842)|courage,discipline|high|To strive, to seek, to find, and not to yield.|
+en|poem|Alfred, Lord Tennyson|In Memoriam A.H.H. (1850)|love,loss|high|'Tis better to have loved and lost//Than never to have loved at all.|
+en|poem|Emily Dickinson|Poems (1891)|hope|high|Hope is the thing with feathers//That perches in the soul,//And sings the tune without the words,//And never stops at all.|
+en|poem|Emily Dickinson|Poems (1890)|wisdom,calm|high|Tell all the truth but tell it slant.|
+en|poem|Emily Dickinson|Poems (1890)|calm,gratitude|high|Forever is composed of Nows.|
+en|poem|Emily Dickinson|Poems (1891)|humility,calm|high|I'm Nobody! Who are you?//Are you Nobody too?|
+en|poem|Percy Bysshe Shelley|Ode to the West Wind (1820)|hope,patience|high|If Winter comes, can Spring be far behind?|
+en|poem|William Blake|Auguries of Innocence|wisdom,calm,gratitude|high|To see a World in a Grain of Sand//And a Heaven in a Wild Flower.|
+en|poem|Robert Browning|Andrea del Sarto (1855)|hope,courage|high|Ah, but a man's reach should exceed his grasp,//Or what's a heaven for?|
+en|poem|Henry Wadsworth Longfellow|The Rainy Day (1842)|loss,hope,patience|high|Into each life some rain must fall,//Some days must be dark and dreary.|
+en|poem|Henry Wadsworth Longfellow|A Psalm of Life (1838)|focus,courage|high|Lives of great men all remind us//We can make our lives sublime.|
+en|poem|William Shakespeare|Hamlet|calm,wisdom|high|There is nothing either good or bad, but thinking makes it so.|
+en|poem|William Shakespeare|Hamlet|wisdom,courage|high|This above all: to thine own self be true.|
+en|poem|William Shakespeare|Measure for Measure|hope,courage|high|Our doubts are traitors,//And make us lose the good we oft might win,//By fearing to attempt.|
+en|poem|William Shakespeare|Measure for Measure|hope,loss|high|The miserable have no other medicine//But only hope.|
+en|poem|John Keats|Endymion (1818)|gratitude,calm|high|A thing of beauty is a joy for ever://Its loveliness increases; it will never//Pass into nothingness.|
+en|poem|Christina Rossetti|Remember (1862)|love,loss|high|Better by far you should forget and smile//Than that you should remember and be sad.|
+en|poem|William Wordsworth|I Wandered Lonely as a Cloud (1807)|gratitude,calm|high|For oft, when on my couch I lie//In vacant or in pensive mood,//They flash upon that inward eye//Which is the bliss of solitude.|
+en|poem|Walt Whitman|Song of Myself (1855)|humility,gratitude|high|I celebrate myself, and sing myself.|
+en|poem|Khalil Gibran|The Prophet (1923)|loss,wisdom,hope|high|Your pain is the breaking of the shell that encloses your understanding.|
+en|poem|Samuel Taylor Coleridge|Work Without Hope (1828)|hope,patience|medium|All Nature seems at work. Slugs leave their lair.|
